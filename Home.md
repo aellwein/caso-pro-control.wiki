@@ -96,3 +96,14 @@ To connect to the Raspberry Pi, i used the following GPIO pins:
 
 You will also find those mappings in ``handlers.py``. Please adjust as appropriate.
 ![pins](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2508.jpg)
+
+Connect the leads on the breadboard and voila, you are ready to test.
+
+![finishing](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2509.jpg)
+![finishing2](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2510.jpg)
+
+After the software setup, you can play around with the web app by controlling your CasoPro!
+Here is a little video:
+
+[![Little Demo](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/preview.png)](https://www.youtube.com/watch?v=2UwJkc3DaE4)
+
