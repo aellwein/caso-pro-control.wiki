@@ -56,8 +56,8 @@ If you look on the panel upside down, you can recognize the points where the but
 
 ![solderings](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2500_1.jpg) 
 
-The buttons all have 4 soldering points on the PCB. So for every button we want to control, we need two wires, first connected to one of upper soldering points and a second connected to one of the lower, no matter which one (they are shortened in upper/lower row). In my use case, i am only interested in Power/Watt/Up/Down buttons.
-So i prepare the ribbon cable by splitting the wires with a model knife:
+The buttons all have 4 soldering points on the PCB. So for every button we want to control, we need two wires, first connected to one of upper soldering points and a second connected to one of the lower, no matter which one (they are shortened in upper/lower row). In my use case, i am only interested in Power/Watt/Up/Down buttons. So i use the 8 wires
+from the right (i remembered them by the color code) and then prepare the ribbon cable by splitting the wires with a model knife:
 
 ![splitwires](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2502.jpg)
 
@@ -70,3 +70,19 @@ The other end of the ribbon cable is put through the vent slots on the backside 
 
 ![slots](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2501.jpg)
 
+Now put together the device: put the bottom part over the upper part, be careful, pay attention that the wires are not going over induction spiral, but aside. After putting it together, screw all the screws, the ribbon cable should came free from the back side of the induction cooker. 
+
+Now we will prepare the connection to the relays and the Raspberry Pi. Split the wires with the thin or model knife.   
+
+![prepare](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2505.jpg)
+
+We also have to tin the wires to make them hard, for relay connection. 
+
+![tin](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2506.jpg)
+
+I recommend to test the relay board (e.g. with LEDs) to determine how it works. Some of the relays react on 
+HIGH pitch and some on LOW. It is also advisable to test which connectors are open and which are closed on default.
+Do only connect the relay connectors which are not shortened, otherwise you may put damage to your device.
+ 
+After connection, you should have something like this:
+![relay connect](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2507.jpg)
