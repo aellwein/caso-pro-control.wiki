@@ -17,11 +17,19 @@ As i figured out, there is no other way to solve the problem, as pressing the bu
 set up the cooker. This is exactly what i want to do with my induction cooker here - i will show how to "press the buttons". In this case, i want to hook up the "Power", "Watt", "Up" and "Down" buttons (the other two are of no interest for me). For this purpose, we will use a Raspberry Pi, which will short-curcuit on these four buttons, but not directly – we will use a relay board with four relays. (Although the Caso Pro 3500 uses 5V in the control curcuit of the panel, 
 it makes more sense to protect the Raspi's curcuits by using a relay module.)
 
-# Needed Stuff
-In order to implement all this, i will use my Raspberry Pi (it is the first model, but does not matter) i bought a 4-channel relay board, a 2m long 16 way ribbon cable, a bread board and a bunch of male/female wire connectors. Besides these, you will need some soldering station and tin-solder.
+# Preparation
+In order to implement all this, i will use my Raspberry Pi (it is the first model, but does not matter) i bought a 4-channel relay board, a 2m long 16 way ribbon cable, a bread board and a bunch of male/female wire connectors. Besides these, you will need some soldering station and tin-solder. Some electrical tape may also come handy in order to organize 
+wirings inside.
 
 ![needed stuff](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2491.jpg)
 
 Of course, the induction cooker and some fitting screwdriver for disassembly.
 
 ![stuff2](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2493.jpg)
+
+Optionally you can use the GPIO breadboard adapter for Raspi together with a ribbon cable, 
+but it is not really necessary:
+
+![gpioadapter](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2492.jpg)
+
+
