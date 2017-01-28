@@ -81,8 +81,18 @@ We also have to tin the wires to make them hard, for relay connection.
 ![tin](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2506.jpg)
 
 I recommend to test the relay board (e.g. with LEDs) to determine how it works. Some of the relays react on 
-HIGH pitch and some on LOW. It is also advisable to test which connectors are open and which are closed on default.
+HIGH pitch and some on LOW. So does mine. You may have to make some adjustments to the source code in order
+to meet your own use case. It is also advisable to test which connectors are open and which are closed on default.
 Do only connect the relay connectors which are not shortened, otherwise you may put damage to your device.
  
 After connection, you should have something like this:
 ![relay connect](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2507.jpg)
+
+To connect to the Raspberry Pi, i used the following GPIO pins:
+* Pin No. 12 (GPIO18) for controlling "Power" button
+* Pin No. 16 (GPIO23) for controlling "Watt" button
+* Pin No. 18 (GPIO24) for controlling "Up" button
+* Pin No. 22 (GPIO25) for controlling "Down" button
+
+You will also find those mappings in ``handlers.py``. Please adjust as appropriate.
+![pins](https://github.com/aellwein/aellwein.github.io/blob/master/casopro/IMG_2508.jpg)
